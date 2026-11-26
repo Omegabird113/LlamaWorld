@@ -1,3 +1,5 @@
+![This showcases @Zednolanbird in his inventory with a pickaxe in his tobhar shown on his back, in a wasteland biome with a forest in the fog, and Banana Plants in the background.](https://cdn.modrinth.com/data/wGcg5UZC/images/be5a62000b8cc376cda7e8a34f75b08d52fef2b0.png)
+
 # LlamaWorld
 
 This is a huge modpack which contains:
